@@ -4,6 +4,12 @@ Dự án này là một hệ thống mô phỏng hạt thời gian thực hiệu
 
 ---
 
+## Video demo
+
+https://github.com/user-attachments/assets/3f49978d-56c6-4a71-a524-3d2062dfa03c
+
+---
+
 ## 📌 Các Tính năng Nổi bật
 
 - ⚡ **Mô phỏng GPGPU FBO:** Sử dụng `GPUComputationRenderer` của Three.js để tính toán vị trí và vận tốc của hàng ngàn hạt trực tiếp trên GPU thông qua các texture nổi (Floating-point Textures).
